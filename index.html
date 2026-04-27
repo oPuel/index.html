@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>478170</title>
+    <style>
+        body { background-color: #000; color: #478170; font-family: 'Courier New', Courier, monospace; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        input { background: transparent; border: 1px solid #478170; color: #478170; padding: 10px; text-align: center; font-size: 1.2em; outline: none; margin-top: 20px; }
+        #message { margin-top: 20px; font-weight: bold; display: none; }
+    </style>
+</head>
+<body>
+    <p>What is the game's name?</p>
+    <input type="text" id="answer" autocomplete="off">
+    <div id="message">Return when prime hours repeat.</div>
+
+    <script>
+        const input = document.getElementById('answer');
+        const msg = document.getElementById('message');
+        input.addEventListener('input', () => {
+            const val = input.value.toLowerCase().trim();
+            if (val === 'my singing monsters' || val === 'msm') {
+                input.style.display = 'none';
+                msg.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>
